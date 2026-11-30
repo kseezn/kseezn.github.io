@@ -1,7 +1,7 @@
 // 네이버 블로그 RSS(최근 글 50개)를 읽어 data/blog-posts.json에 합쳐 저장합니다.
 // 실행: npm run sync:blog   (GitHub Actions가 3시간마다 자동으로 실행합니다)
 // - 이미 저장된 글은 지우지 않고 쌓아 둡니다. (RSS에는 최근 글만 나오기 때문)
-// - 분류: data/blog-overrides.json 지정 > '현명소식' 태그 > 'HR뉴스' 태그 > 인사이트
+// - 분류: data/blog-overrides.json 지정 > 법인 소식 태그 > HR뉴스 태그 > 인사이트 (태그 이름은 아래 TAG_SECTIONS)
 // - 블로그 접속이 실패하면 기존 파일을 그대로 두고, 빌드는 멈추지 않습니다.
 
 import { readFile, rename, writeFile } from "node:fs/promises";
@@ -10,6 +10,18 @@ const BLOG_ID = "nomusa91";
 const RSS_URL = `https://rss.blog.naver.com/${BLOG_ID}.xml`;
 const DATA_FILE = new URL("../data/blog-posts.json", import.meta.url);
 const OVERRIDES_FILE = new URL("../data/blog-overrides.json", import.meta.url);
+
+// 블로그 태그로 분류하기: 이 중 하나라도 붙어 있으면 해당 메뉴로 보냅니다.
+// 띄어쓰기·대소문자·# 는 무시합니다. (예: "#법인 소식", "hr뉴스" 도 인식)
+const TAG_SECTIONS = [
+  { section: "news", tags: ["법인소식", "현명소식"] }, // 법인 소식
+  { section: "hrnews", tags: ["HR뉴스"] }, // HR뉴스
+];
+const normalizeTag = (tag) => String(tag).replace(/^#/, "").replace(/\s+/g, "").toUpperCase();
+function sectionByTags(tags) {
+  const mine = new Set(tags.map(normalizeTag));
+  return TAG_SECTIONS.find((rule) => rule.tags.some((tag) => mine.has(normalizeTag(tag))))?.section;
+}
 const SECTIONS = ["insights", "news", "hrnews"];
 
 const NAMED = { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", nbsp: " " };
@@ -141,7 +153,7 @@ function mergePosts(previous, incoming, overrides) {
   for (const post of merged.values()) {
     const entry = overrides[post.id] ?? {};
     const tags = post.tags ?? [];
-    const bySection = tags.includes("현명소식") ? "news" : tags.includes("HR뉴스") ? "hrnews" : "insights";
+    const bySection = sectionByTags(tags) ?? "insights";
     post.section = entry.section ?? bySection;
     if (!SECTIONS.includes(post.section)) throw new Error(`잘못된 분류: ${post.id}`);
     post.hidden = Boolean(entry.hidden);
