@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-02T02:50:45.421Z",
+  "updatedAt": "2026-12-03T02:31:56.403Z",
   "videos": [
+    {
+      "id": "DUmGjpJbQEc",
+      "title": "AI세상에서 노무사가 살아남는 법  #노동법 #노무사 #노동청",
+      "published": "2026-12-02T07:00:55.000Z",
+      "url": "https://www.youtube.com/watch?v=DUmGjpJbQEc",
+      "thumbnail": "https://i.ytimg.com/vi/DUmGjpJbQEc/hqdefault.jpg",
+      "channel": "UCIefBnoyqD7sQTROpgY9Mlw",
+      "channelName": "현명한 노무사"
+    },
     {
       "id": "md_YavqZ6mE",
       "title": "노무사 출장 가는 중 대화 3 #쇼츠 #웃긴영상 #시간",
@@ -160,15 +169,6 @@
       "published": "2026-10-25T10:02:21.000Z",
       "url": "https://www.youtube.com/watch?v=Ok7WtKNsr7Y",
       "thumbnail": "https://i.ytimg.com/vi/Ok7WtKNsr7Y/hqdefault.jpg",
-      "channel": "UCIefBnoyqD7sQTROpgY9Mlw",
-      "channelName": "현명한 노무사"
-    },
-    {
-      "id": "2GwpF5i6q4w",
-      "title": "노무법인 현명 대표 X 부대표 - NEON (A2O LITE) [AI Dance] #쇼츠 #neon #a2olite #노무사",
-      "published": "2026-10-20T10:03:33.000Z",
-      "url": "https://www.youtube.com/watch?v=2GwpF5i6q4w",
-      "thumbnail": "https://i.ytimg.com/vi/2GwpF5i6q4w/hqdefault.jpg",
       "channel": "UCIefBnoyqD7sQTROpgY9Mlw",
       "channelName": "현명한 노무사"
     }
