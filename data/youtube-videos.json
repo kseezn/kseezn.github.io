@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-03T02:31:56.403Z",
+  "updatedAt": "2026-12-04T14:58:29.724Z",
   "videos": [
+    {
+      "id": "-L4R89GHYUI",
+      "title": "직장 내 괴롭힘 가해자가 됐을 때 #노동법 #노동청 #직장내괴롭힘",
+      "published": "2026-12-04T08:27:24.000Z",
+      "url": "https://www.youtube.com/watch?v=-L4R89GHYUI",
+      "thumbnail": "https://i.ytimg.com/vi/-L4R89GHYUI/hqdefault.jpg",
+      "channel": "UCIefBnoyqD7sQTROpgY9Mlw",
+      "channelName": "현명한 노무사"
+    },
     {
       "id": "DUmGjpJbQEc",
       "title": "AI세상에서 노무사가 살아남는 법  #노동법 #노무사 #노동청",
@@ -160,15 +169,6 @@
       "published": "2026-11-01T10:01:05.000Z",
       "url": "https://www.youtube.com/watch?v=iu4Lv3ANgUE",
       "thumbnail": "https://i.ytimg.com/vi/iu4Lv3ANgUE/hqdefault.jpg",
-      "channel": "UCIefBnoyqD7sQTROpgY9Mlw",
-      "channelName": "현명한 노무사"
-    },
-    {
-      "id": "Ok7WtKNsr7Y",
-      "title": "K-대표의 출근길",
-      "published": "2026-10-25T10:02:21.000Z",
-      "url": "https://www.youtube.com/watch?v=Ok7WtKNsr7Y",
-      "thumbnail": "https://i.ytimg.com/vi/Ok7WtKNsr7Y/hqdefault.jpg",
       "channel": "UCIefBnoyqD7sQTROpgY9Mlw",
       "channelName": "현명한 노무사"
     }
