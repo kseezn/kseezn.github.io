@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-04T14:58:29.724Z",
+  "updatedAt": "2026-12-06T17:57:49.515Z",
   "videos": [
+    {
+      "id": "Fd0x1-Avlzo",
+      "title": "[법정의무교육 1편/장애인 인식개선 교육] 장애우? 정상인? 다 틀린 말입니다! #법정의무교육 #강의",
+      "published": "2026-12-06T11:37:59.000Z",
+      "url": "https://www.youtube.com/watch?v=Fd0x1-Avlzo",
+      "thumbnail": "https://i.ytimg.com/vi/Fd0x1-Avlzo/hqdefault.jpg",
+      "channel": "UCIefBnoyqD7sQTROpgY9Mlw",
+      "channelName": "현명한 노무사"
+    },
     {
       "id": "-L4R89GHYUI",
       "title": "직장 내 괴롭힘 가해자가 됐을 때 #노동법 #노동청 #직장내괴롭힘",
@@ -160,15 +169,6 @@
       "published": "2026-11-08T14:35:26.000Z",
       "url": "https://www.youtube.com/watch?v=b7M1YaRKHGc",
       "thumbnail": "https://i.ytimg.com/vi/b7M1YaRKHGc/hqdefault.jpg",
-      "channel": "UCIefBnoyqD7sQTROpgY9Mlw",
-      "channelName": "현명한 노무사"
-    },
-    {
-      "id": "iu4Lv3ANgUE",
-      "title": "빌렸으면 갚는겁니다 #노무사 #회사 #대여금",
-      "published": "2026-11-01T10:01:05.000Z",
-      "url": "https://www.youtube.com/watch?v=iu4Lv3ANgUE",
-      "thumbnail": "https://i.ytimg.com/vi/iu4Lv3ANgUE/hqdefault.jpg",
       "channel": "UCIefBnoyqD7sQTROpgY9Mlw",
       "channelName": "현명한 노무사"
     }
