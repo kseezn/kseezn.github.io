@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-09T21:14:10.334Z",
+  "updatedAt": "2026-12-11T23:40:16.247Z",
   "videos": [
+    {
+      "id": "2FOrHzWk54E",
+      "title": "공황장애를 겪은 노무사, 지금은?  #노동법 #노동청 #노무사 #공황장애",
+      "published": "2026-12-11T07:10:32.000Z",
+      "url": "https://www.youtube.com/watch?v=2FOrHzWk54E",
+      "thumbnail": "https://i.ytimg.com/vi/2FOrHzWk54E/hqdefault.jpg",
+      "channel": "UCIefBnoyqD7sQTROpgY9Mlw",
+      "channelName": "현명한 노무사"
+    },
     {
       "id": "PUl48nA6EFo",
       "title": "교육도 하고, 박정민도 닮은(?) 대표님  #노동법 #노무사 #박정민",
@@ -160,15 +169,6 @@
       "published": "2026-11-16T07:25:38.000Z",
       "url": "https://www.youtube.com/watch?v=69F5eTGp1Qo",
       "thumbnail": "https://i.ytimg.com/vi/69F5eTGp1Qo/hqdefault.jpg",
-      "channel": "UCIefBnoyqD7sQTROpgY9Mlw",
-      "channelName": "현명한 노무사"
-    },
-    {
-      "id": "WAjl8VW4QZ4",
-      "title": "누군가는 몇 년을 버텼는데… AI로 수석 합격했다고?",
-      "published": "2026-11-16T06:14:16.000Z",
-      "url": "https://www.youtube.com/watch?v=WAjl8VW4QZ4",
-      "thumbnail": "https://i.ytimg.com/vi/WAjl8VW4QZ4/hqdefault.jpg",
       "channel": "UCIefBnoyqD7sQTROpgY9Mlw",
       "channelName": "현명한 노무사"
     }
