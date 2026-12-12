@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-11T23:40:16.247Z",
+  "updatedAt": "2026-12-12T14:53:46.147Z",
   "videos": [
+    {
+      "id": "uFyYcYBE1eU",
+      "title": "[법정의무교육 2편] 성희롱은 형사처벌 대상이 아니다? | 직장 내 성희롱 예방교육 #법정의무교육 #강의",
+      "published": "2026-12-12T10:04:28.000Z",
+      "url": "https://www.youtube.com/watch?v=uFyYcYBE1eU",
+      "thumbnail": "https://i.ytimg.com/vi/uFyYcYBE1eU/hqdefault.jpg",
+      "channel": "UCIefBnoyqD7sQTROpgY9Mlw",
+      "channelName": "현명한 노무사"
+    },
     {
       "id": "2FOrHzWk54E",
       "title": "공황장애를 겪은 노무사, 지금은?  #노동법 #노동청 #노무사 #공황장애",
@@ -21,7 +30,7 @@
     },
     {
       "id": "Fd0x1-Avlzo",
-      "title": "[법정의무교육 1편/장애인 인식개선 교육] 장애우? 정상인? 다 틀린 말입니다! #법정의무교육 #강의",
+      "title": "[법정의무교육 1편] 장애우? 정상인? 다 틀린 말입니다! | 장애인 인식개선 교육 #법정의무교육 #강의",
       "published": "2026-12-06T11:37:59.000Z",
       "url": "https://www.youtube.com/watch?v=Fd0x1-Avlzo",
       "thumbnail": "https://i.ytimg.com/vi/Fd0x1-Avlzo/hqdefault.jpg",
@@ -160,15 +169,6 @@
       "published": "2026-11-18T06:09:57.000Z",
       "url": "https://www.youtube.com/watch?v=kWHpNSPkxk4",
       "thumbnail": "https://i.ytimg.com/vi/kWHpNSPkxk4/hqdefault.jpg",
-      "channel": "UCIefBnoyqD7sQTROpgY9Mlw",
-      "channelName": "현명한 노무사"
-    },
-    {
-      "id": "69F5eTGp1Qo",
-      "title": "현명에서 함께 일합시다!",
-      "published": "2026-11-16T07:25:38.000Z",
-      "url": "https://www.youtube.com/watch?v=69F5eTGp1Qo",
-      "thumbnail": "https://i.ytimg.com/vi/69F5eTGp1Qo/hqdefault.jpg",
       "channel": "UCIefBnoyqD7sQTROpgY9Mlw",
       "channelName": "현명한 노무사"
     }
