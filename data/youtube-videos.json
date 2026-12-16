@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-13T21:50:22.788Z",
+  "updatedAt": "2026-12-16T17:21:36.233Z",
   "videos": [
+    {
+      "id": "rEDR0t6P8wc",
+      "title": "노무사가 재벌 되는 법  #노동법 #노무사 #노동청",
+      "published": "2026-12-16T07:17:26.000Z",
+      "url": "https://www.youtube.com/watch?v=rEDR0t6P8wc",
+      "thumbnail": "https://i.ytimg.com/vi/rEDR0t6P8wc/hqdefault.jpg",
+      "channel": "UCIefBnoyqD7sQTROpgY9Mlw",
+      "channelName": "현명한 노무사"
+    },
     {
       "id": "uwL2SeYfmFw",
       "title": "대출받아 월급 줬더니 \"회사 경영권 내놔라\"? #노조",
@@ -160,15 +169,6 @@
       "published": "2026-11-19T07:17:10.000Z",
       "url": "https://www.youtube.com/watch?v=k_iS1U2D9UE",
       "thumbnail": "https://i.ytimg.com/vi/k_iS1U2D9UE/hqdefault.jpg",
-      "channel": "UCIefBnoyqD7sQTROpgY9Mlw",
-      "channelName": "현명한 노무사"
-    },
-    {
-      "id": "wWe4g2O_VvI",
-      "title": "누군가는 몇 년을 버텼는데… #세무사시험 #수석 #부정행위",
-      "published": "2026-11-18T09:53:37.000Z",
-      "url": "https://www.youtube.com/watch?v=wWe4g2O_VvI",
-      "thumbnail": "https://i.ytimg.com/vi/wWe4g2O_VvI/hqdefault.jpg",
       "channel": "UCIefBnoyqD7sQTROpgY9Mlw",
       "channelName": "현명한 노무사"
     }
