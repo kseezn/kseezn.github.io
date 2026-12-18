@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-16T17:21:36.233Z",
+  "updatedAt": "2026-12-18T09:45:56.285Z",
   "videos": [
+    {
+      "id": "-hc6mgmZGpk",
+      "title": "노무사 발작버튼  #노동법  #노무사  #노동청 #발작버튼",
+      "published": "2026-12-18T08:30:04.000Z",
+      "url": "https://www.youtube.com/watch?v=-hc6mgmZGpk",
+      "thumbnail": "https://i.ytimg.com/vi/-hc6mgmZGpk/hqdefault.jpg",
+      "channel": "UCIefBnoyqD7sQTROpgY9Mlw",
+      "channelName": "현명한 노무사"
+    },
     {
       "id": "rEDR0t6P8wc",
       "title": "노무사가 재벌 되는 법  #노동법 #노무사 #노동청",
@@ -160,15 +169,6 @@
       "published": "2026-11-22T08:28:18.000Z",
       "url": "https://www.youtube.com/watch?v=BESmYwMSDRA",
       "thumbnail": "https://i.ytimg.com/vi/BESmYwMSDRA/hqdefault.jpg",
-      "channel": "UCIefBnoyqD7sQTROpgY9Mlw",
-      "channelName": "현명한 노무사"
-    },
-    {
-      "id": "k_iS1U2D9UE",
-      "title": "35기 노무사 여러분들을 초대합니다!! #노무사 #노동법",
-      "published": "2026-11-19T07:17:10.000Z",
-      "url": "https://www.youtube.com/watch?v=k_iS1U2D9UE",
-      "thumbnail": "https://i.ytimg.com/vi/k_iS1U2D9UE/hqdefault.jpg",
       "channel": "UCIefBnoyqD7sQTROpgY9Mlw",
       "channelName": "현명한 노무사"
     }
