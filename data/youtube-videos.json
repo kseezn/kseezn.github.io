@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-25T10:43:43.356Z",
+  "updatedAt": "2026-12-26T17:43:26.727Z",
   "videos": [
+    {
+      "id": "lAPqYmzr-O0",
+      "title": "[법정의무교육 3편] 홧김에 욕 한 번, 이것도 직장 내 괴롭힘일까? | 직장 내 괴롭힘 예방교육 #법정의무교육 #강의",
+      "published": "2026-12-26T13:32:14.000Z",
+      "url": "https://www.youtube.com/watch?v=lAPqYmzr-O0",
+      "thumbnail": "https://i.ytimg.com/vi/lAPqYmzr-O0/hqdefault.jpg",
+      "channel": "UCIefBnoyqD7sQTROpgY9Mlw",
+      "channelName": "현명한 노무사"
+    },
     {
       "id": "8cFqLARIIoM",
       "title": "흔한 K-대표의 출근길(feat. 새벽 3시) #노무사 #노동법 #노동청 #출근길",
@@ -133,15 +142,6 @@
       "published": "2026-11-29T10:00:24.000Z",
       "url": "https://www.youtube.com/watch?v=F4y3TDdR5LE",
       "thumbnail": "https://i.ytimg.com/vi/F4y3TDdR5LE/hqdefault.jpg",
-      "channel": "UCIefBnoyqD7sQTROpgY9Mlw",
-      "channelName": "현명한 노무사"
-    },
-    {
-      "id": "_kojYXdZzLw",
-      "title": "인사위원회에서까지 AI돌린 직원의 최후  #노무사 #노동법 #해고 #징계",
-      "published": "2026-11-27T02:10:12.000Z",
-      "url": "https://www.youtube.com/watch?v=_kojYXdZzLw",
-      "thumbnail": "https://i.ytimg.com/vi/_kojYXdZzLw/hqdefault.jpg",
       "channel": "UCIefBnoyqD7sQTROpgY9Mlw",
       "channelName": "현명한 노무사"
     },
